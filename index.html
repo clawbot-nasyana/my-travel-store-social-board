@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Travel Store - Social Media Board</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Fixed Header -->
+  <header class="header">
+    <div class="header-brand">
+      <div class="logo-container">
+        <svg class="logo" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="18" stroke="var(--primary)" stroke-width="3"/>
+          <path d="M12 20C12 15.5817 15.5817 12 20 12C24.4183 12 28 15.5817 28 20" stroke="var(--primary)" stroke-width="2" stroke-linecap="round"/>
+          <path d="M20 12V8M20 32V28M8 20H12M28 20H32" stroke="var(--primary)" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="20" cy="20" r="4" fill="var(--primary)"/>
+        </svg>
+      </div>
+      <span class="brand-name">My Travel Store</span>
+    </div>
+    <div class="header-actions">
+      <div class="ratio-toggle">
+        <button class="ratio-btn active" data-ratio="1:1">1:1</button>
+        <button class="ratio-btn" data-ratio="4:5">4:5</button>
+      </div>
+      <button class="download-all-btn" id="downloadAllBtn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Download All
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Scrollable Content -->
+  <main class="main">
+    <div class="grid" id="postGrid">
+      <!-- Post 1: Bold & Minimal - STAT_BIG_NUMBER -->
+      <div class="tile-wrapper">
+        <div class="tile" data-ratio="1:1" data-post="1" data-variety="bold-minimal">
+          <div class="tile-content stat-big-number">
+            <div class="stat">50+</div>
+            <div class="label">Countries</div>
+            <div class="subtext">Waiting to be explored</div>
+          </div>
+          <div class="tile-logo">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="18" stroke="var(--text-muted)" stroke-width="2"/>
+              <path d="M12 20C12 15.5817 15.5817 12 20 12C24.4183 12 28 15.5817 28 20" stroke="var(--text-muted)" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="20" cy="20" r="3" fill="var(--text-muted)"/>
+            </svg>
+            <span>My Travel Store</span>
+          </div>
+        </div>
+        <button class="tile-download" data-post="1">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Download PNG
+        </button>
+      </div>
+
+      <!-- Post 2: Bold & Minimal - STAT_BIG_NUMBER -->
+      <div class="tile-wrapper">
+        <div class="tile" data-ratio="4:5" data-post="2" data-variety="bold-minimal">
+          <div class="tile-content stat-big-number">
+            <div class="stat">24/7</div>
+            <div class="label">Support</div>
+            <div class="subtext">Wherever you wander</div>
+          </div>
+          <div class="tile-logo">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="18" stroke="var(--text-muted)" stroke-width="2"/>
+              <path d="M12 20C12 15.5817 15.5817 12 20 12C24.4183 12 28 15.5817 28 20" stroke="var(--text-muted)" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="20" cy="20" r="3" fill="var(--text-muted)"/>
+            </svg>
+            <span>My Travel Store</span>
+          </div>
+        </div>
+        <button class="tile-download" data-post="2">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Download PNG
+        </button>
+      </div>
+
+      <!-- Post 3: Bold & Minimal - QUOTE_TESTIMONIAL -->
+      <div class="tile-wrapper">
+        <div class="tile" data-ratio="1:1" data-post="3" data-variety="bold-minimal">
+          <div class="tile-content quote-testimonial">
+            <div class="quote-mark">"</div>
+            <div class="quote-text">Best trip of my life. Everything was perfectly planned.</div>
+            <div class="quote-author">— Sarah Mitchell</div>
+            <div class="quote-title">Adventure Enthusiast</div>
+          </div>
+          <div class="tile-logo">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="18" stroke="var(--text-muted)" stroke-width="2"/>
+              <path d="M12 20C12 15.5817 15.5817 12 20 12C24.4183 12 28 15.5817 28 20" stroke="var(--text-muted)" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="20" cy="20" r="3" fill="var(--text-muted)"/>
+            </svg>
+            <span>My Travel Store</span>
+          </div>
+        </div>
+        <button class="tile-download" data-post="3">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Download PNG
+        </button>
+      </div>
+
+      <!-- Post 4: Bold & Minimal - STAT_BIG_NUMBER -->
+      <div class="tile-wrapper">
+        <div class="tile" data-ratio="4:5" data-post="4" data-variety="bold-minimal">
+          <div class="tile-content stat-big-number">
+            <div class="stat">$0</div>
+            <div class="label">Booking Fees</div>
+            <div class="subtext">Transparent pricing always</div>
+          </div>
+          <div class="tile-logo">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="18" stroke="var(--text-muted)" stroke-width="2"/>
+              <path d="M12 20C12 15.5817 15.5817 12 20 12C24.4183 12 28 15.5817 28 20" stroke="var(--text-muted)" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="20" cy="20" r="3" fill="var(--text-muted)"/>
+            </svg>
+            <span>My Travel Store</span>
+          </div>
+        </div>
+        <button class="tile-download" data-post="4">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Download PNG
+        </button>
+      </div>
+
+      <!-- Post 5: Corporate - SERVICE_3_BULLETS -->
+      <div class="tile-wrapper">
+        <div class="tile" data-ratio="1:1" data-post="5" data-variety="corporate">
+          <div class="tile-content service-bullets">
+            <div class="bullets-title">Business Travel Solutions</div>
+            <ul class="bullets-list">
+              <li>Corporate rates on flights & hotels</li>
+              <li>Dedicated account management</li>
+              <li>Detailed expense reporting</li>
+            </ul>
+          </div>
+          <div class="tile-logo">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="18" stroke="var(--text-muted)" stroke-width="2"/>
+              <path d="M12 20C12 15.5817 15.5817 12 20 12C24.4183 12 28 15.5817 28 20" stroke="var(--text-muted)" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="20" cy="20" r="3" fill="var(--text-muted)"/>
+            </svg>
+            <span>My Travel Store</span>
+          </div>
+        </div>
+        <button class="tile-download" data-post="5">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Download PNG
+        </button>
+      </div>
+
+      <!-- Post 6: Corporate - QUOTE_TESTIMONIAL -->
+      <div class="tile-wrapper">
+        <div class="tile" data-ratio="4:5" data-post="6" data-variety="corporate">
+          <div class="tile-content quote-testimonial">
+            <div class="quote-mark">"</div>
+            <div class="quote-text">My Travel Store handled our company's global retreat flawlessly. Highly recommended.</div>
+            <div class="quote-author">— James Chen</div>
+            <div class="quote-title">CEO, TechVentures Inc.</div>
+          </div>
+          <div class="tile-logo">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="18" stroke="var(--text-muted)" stroke-width="2"/>
+              <path d="M12 20C12 15.5817 15.5817 12 20 12C24.4183 12 28 15.5817 28 20" stroke="var(--text-muted)" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="20" cy="20" r="3" fill="var(--text-muted)"/>
+            </svg>
+            <span>My Travel Store</span>
+          </div>
+        </div>
+        <button class="tile-download" data-post="6">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Download PNG
+        </button>
+      </div>
+
+      <!-- Post 7: Corporate - SERVICE_3_BULLETS -->
+      <div class="tile-wrapper">
+        <div class="tile" data-ratio="1:1" data-post="7" data-variety="corporate">
+          <div class="tile-content service-bullets">
+            <div class="bullets-title">Why Choose Us</div>
+            <ul class="bullets-list">
+              <li>15+ years industry experience</li>
+              <li>ATOL & ABTA protected</li>
+              <li>Price match guarantee</li>
+            </ul>
+          </div>
+          <div class="tile-logo">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="18" stroke="var(--text-muted)" stroke-width="2"/>
+              <path d="M12 20C12 15.5817 15.5817 12 20 12C24.4183 12 28 15.5817 28 20" stroke="var(--text-muted)" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="20" cy="20" r="3" fill="var(--text-muted)"/>
+            </svg>
+            <span>My Travel Store</span>
+          </div>
+        </div>
+        <button class="tile-download" data-post="7">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Download PNG
+        </button>
+      </div>
+
+      <!-- Post 8: Playful - STAT_BIG_NUMBER -->
+      <div class="tile-wrapper">
+        <div class="tile" data-ratio="4:5" data-post="8" data-variety="playful">
+          <div class="tile-content stat-big-number playful">
+            <div class="stat">1000+</div>
+            <div class="label">Happy Travelers</div>
+            <div class="subtext">Join the adventure!</div>
+          </div>
+          <div class="tile-logo">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="18" stroke="var(--text-muted)" stroke-width="2"/>
+              <path d="M12 20C12 15.5817 15.5817 12 20 12C24.4183 12 28 15.5817 28 20" stroke="var(--text-muted)" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="20" cy="20" r="3" fill="var(--text-muted)"/>
+            </svg>
+            <span>My Travel Store</span>
+          </div>
+        </div>
+        <button class="tile-download" data-post="8">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Download PNG
+        </button>
+      </div>
+
+      <!-- Post 9: Playful - QUOTE_TESTIMONIAL -->
+      <div class="tile-wrapper">
+        <div class="tile" data-ratio="1:1" data-post="9" data-variety="playful">
+          <div class="tile-content quote-testimonial playful">
+            <div class="quote-mark">"</div>
+            <div class="quote-text">I never thought I could afford my dream trip. They made it happen!</div>
+            <div class="quote-author">— Emma Rodriguez</div>
+            <div class="quote-title">Solo Traveler</div>
+          </div>
+          <div class="tile-logo">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="18" stroke="var(--text-muted)" stroke-width="2"/>
+              <path d="M12 20C12 15.5817 15.5817 12 20 12C24.4183 12 28 15.5817 28 20" stroke="var(--text-muted)" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="20" cy="20" r="3" fill="var(--text-muted)"/>
+            </svg>
+            <span>My Travel Store</span>
+          </div>
+        </div>
+        <button class="tile-download" data-post="9">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Download PNG
+        </button>
+      </div>
+
+      <!-- Post 10: Playful - SERVICE_3_BULLETS -->
+      <div class="tile-wrapper">
+        <div class="tile" data-ratio="4:5" data-post="10" data-variety="playful">
+          <div class="tile-content service-bullets playful">
+            <div class="bullets-title">Where Will You Go?</div>
+            <ul class="bullets-list">
+              <li>Beach escapes & island hopping</li>
+              <li>Mountain adventures & hiking</li>
+              <li>City breaks & culture tours</li>
+            </ul>
+          </div>
+          <div class="tile-logo">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="18" stroke="var(--text-muted)" stroke-width="2"/>
+              <path d="M12 20C12 15.5817 15.5817 12 20 12C24.4183 12 28 15.5817 28 20" stroke="var(--text-muted)" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="20" cy="20" r="3" fill="var(--text-muted)"/>
+            </svg>
+            <span>My Travel Store</span>
+          </div>
+        </div>
+        <button class="tile-download" data-post="10">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Download PNG
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Fixed Footer -->
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> My Travel Store. All rights reserved.</p>
+  </footer>
+
+  <script src="render.js"></script>
+</body>
+</html>

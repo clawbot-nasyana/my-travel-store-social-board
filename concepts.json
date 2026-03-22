@@ -1,0 +1,131 @@
+{
+  "varieties": [
+    {
+      "name": "Bold & Minimal",
+      "description": "High contrast designs with large typography, minimal elements, and focus on impact. Perfect for grabbing attention in busy feeds.",
+      "posts": [
+        {
+          "id": 1,
+          "layout": "STAT_BIG_NUMBER",
+          "content": {
+            "stat": "50+",
+            "label": "Countries",
+            "subtext": "Waiting to be explored"
+          },
+          "ratio": "1:1"
+        },
+        {
+          "id": 2,
+          "layout": "STAT_BIG_NUMBER",
+          "content": {
+            "stat": "24/7",
+            "label": "Support",
+            "subtext": "Wherever you wander"
+          },
+          "ratio": "4:5"
+        },
+        {
+          "id": 3,
+          "layout": "QUOTE_TESTIMONIAL",
+          "content": {
+            "quote": "Best trip of my life. Everything was perfectly planned.",
+            "author": "Sarah Mitchell",
+            "title": "Adventure Enthusiast"
+          },
+          "ratio": "1:1"
+        },
+        {
+          "id": 4,
+          "layout": "STAT_BIG_NUMBER",
+          "content": {
+            "stat": "$0",
+            "label": "Booking Fees",
+            "subtext": "Transparent pricing always"
+          },
+          "ratio": "4:5"
+        }
+      ]
+    },
+    {
+      "name": "Corporate/Professional",
+      "description": "Trustworthy tone with enterprise-ready feel. Professional language and data-driven messaging for confident travelers.",
+      "posts": [
+        {
+          "id": 5,
+          "layout": "SERVICE_3_BULLETS",
+          "content": {
+            "title": "Business Travel Solutions",
+            "bullets": [
+              "Corporate rates on flights & hotels",
+              "Dedicated account management",
+              "Detailed expense reporting"
+            ]
+          },
+          "ratio": "1:1"
+        },
+        {
+          "id": 6,
+          "layout": "QUOTE_TESTIMONIAL",
+          "content": {
+            "quote": "My Travel Store handled our company's global retreat flawlessly. Highly recommended.",
+            "author": "James Chen",
+            "title": "CEO, TechVentures Inc."
+          },
+          "ratio": "4:5"
+        },
+        {
+          "id": 7,
+          "layout": "SERVICE_3_BULLETS",
+          "content": {
+            "title": "Why Choose Us",
+            "bullets": [
+              "15+ years industry experience",
+              "ATOL & ABTA protected",
+              "Price match guarantee"
+            ]
+          },
+          "ratio": "1:1"
+        }
+      ]
+    },
+    {
+      "name": "Playful/Creative",
+      "description": "Fun and energetic approach with approachable voice. Creative language and engaging questions to inspire wanderlust.",
+      "posts": [
+        {
+          "id": 8,
+          "layout": "STAT_BIG_NUMBER",
+          "content": {
+            "stat": "1000+",
+            "label": "Happy Travelers",
+            "subtext": "Join the adventure!"
+          },
+          "ratio": "4:5"
+        },
+        {
+          "id": 9,
+          "layout": "QUOTE_TESTIMONIAL",
+          "content": {
+            "quote": "I never thought I could afford my dream trip. They made it happen!",
+            "author": "Emma Rodriguez",
+            "title": "Solo Traveler"
+          },
+          "ratio": "1:1"
+        },
+        {
+          "id": 10,
+          "layout": "SERVICE_3_BULLETS",
+          "content": {
+            "title": "Where Will You Go?",
+            "bullets": [
+              "Beach escapes & island hopping",
+              "Mountain adventures & hiking",
+              "City breaks & culture tours"
+            ]
+          },
+          "ratio": "4:5"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "clientSlug": "my-travel-store",
+  "brandName": "My Travel Store",
+  "domain": "my-travel-store.com",
+  "logo": {
+    "type": "local",
+    "value": "/assets/logo.svg"
+  },
+  "colors": {
+    "primary": "#FF0000",
+    "secondary": "#0000FF",
+    "accent": "#FFFFFF"
+  },
+  "fonts": {
+    "heading": "Verdana",
+    "body": "Verdana"
+  },
+  "content": {
+    "numPosts": 10,
+    "ratios": ["1:1", "4:5"]
+  },
+  "positioning": {
+    "oneLiner": "Your gateway to unforgettable journeys and adventures"
+  },
+  "createdAt": "2026-03-23T04:48:00Z"
+}
